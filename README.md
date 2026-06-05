@@ -74,6 +74,8 @@ Evaluates the relationship between product importance and product cost.
 - Supply Chain Analytics
 - Interactive Data Visualization
 
-## Dashboard Preview
+## Dashboard Preview  
+<img width="604" height="374" alt="ecommerce_Dashboard" src="https://github.com/user-attachments/assets/d8a5ed03-49f5-4abd-b817-bd5a638baab7" />
+
 
 
